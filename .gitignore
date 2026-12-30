@@ -1,9 +1,8 @@
-# Environment variables & secrets
+# Environment variables & secrets (keep .env.example tracked)
 .env
-.env.local
-Backend/.env
-Frontend/.env
-*.env
+.env.*
+!.env.example
+*.local
 
 # Python / FastAPI
 __pycache__/
@@ -14,16 +13,14 @@ venv/
 env/
 .pytest_cache/
 
-# Local vector DB & uploads
-Backend/chroma_db/
+# Local vector DB
 chroma_db/
 *.sqlite3
 
 # Node / React / Vite
 node_modules/
-Frontend/node_modules/
-Frontend/dist/
 dist/
+.vite/
 npm-debug.log*
 
 # OS & editor files
